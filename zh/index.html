@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atomic.eCTD — 免费 eCTD 查看器、验证器和编译器</title>
+<meta name="description" content="针对 11 个以上监管机构，验证、查看和编译 eCTD 申报资料。测试阶段免费使用。">
+<link rel="alternate" hreflang="en" href="https://atomicectd.com/">
+<link rel="alternate" hreflang="bg" href="https://atomicectd.com/bg/">
+<link rel="alternate" hreflang="de" href="https://atomicectd.com/de/">
+<link rel="alternate" hreflang="fr" href="https://atomicectd.com/fr/">
+<link rel="alternate" hreflang="ja" href="https://atomicectd.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://atomicectd.com/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://atomicectd.com/zh/">
+<link rel="alternate" hreflang="x-default" href="https://atomicectd.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+html:lang(zh) body,html:lang(zh) .btn-primary,html:lang(zh) .ed-price span{font-family:'Outfit','Noto Sans SC',sans-serif;}
+html:lang(zh) h1,html:lang(zh) h2,html:lang(zh) h3,html:lang(zh) h4{font-family:'Cormorant Garamond','Noto Serif SC',serif;line-height:1.3;}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/zh/">
+    <div class="logo-mark">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="3" fill="#1A5C45"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.55" fill="none"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.35" fill="none" transform="rotate(60 16 16)"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.35" fill="none" transform="rotate(120 16 16)"/>
+        <circle cx="16" cy="4" r="1.8" fill="#B8711A" opacity="0.8"/>
+        <circle cx="27" cy="10" r="1.4" fill="#1A5C45" opacity="0.7"/>
+        <circle cx="5" cy="22" r="1.4" fill="#1A5C45" opacity="0.7"/>
+      </svg>
+    </div>
+    <span class="nav-brand">Atomic.<em>eCTD</em></span>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#features">功能</a></li>
+      <li><a href="#why-atomic">为何名为 Atomic.eCTD？</a></li>
+      <li><a href="#regions">覆盖地区</a></li>
+      <li><a href="#editions">版本</a></li>
+      <li><a href="#contact">联系我们</a></li>
+      <li><a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="nav-cta">申请下载</a></li>
+    </ul>
+    <div class="lang-switch">
+      <a href="/" hreflang="en">EN</a><a href="/bg/" hreflang="bg">BG</a><a href="/de/" hreflang="de">DE</a><a href="/fr/" hreflang="fr">FR</a><a href="/ja/" hreflang="ja">日本語</a><a href="/ko/" hreflang="ko">한국어</a><a href="/zh/" hreflang="zh" class="on">中文</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg-circle" style="width:700px;height:700px;top:-200px;right:-200px;"></div>
+  <div class="hero-bg-circle" style="width:400px;height:400px;bottom:-100px;left:-100px;background:radial-gradient(ellipse,rgba(184,113,26,0.05) 0%,transparent 70%);"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="chip label">
+        <div class="chip-dot"></div>
+        测试阶段免费 — 请使用企业邮箱申请使用
+      </div>
+      <h1>
+        完整的 eCTD 套件。<br>
+        <em>完全免费。</em>
+      </h1>
+      <p class="hero-sub">
+        针对 11 个以上监管机构验证、查看<em style="font-style:italic;color:var(--ink);">并编译</em> eCTD 申报资料——测试阶段免费使用。请用企业邮箱给我们写信，我们将直接把下载链接发送给您。
+      </p>
+      <div class="hero-actions">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          申请免费下载
+        </a>
+        <a href="#editions" class="btn-ghost">
+          查看包含内容
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hstat-n">11<em>+</em></div>
+          <div class="hstat-l">个监管地区</div>
+        </div>
+        <div>
+          <div class="hstat-n"><em>3</em></div>
+          <div class="hstat-l">款工具合而为一</div>
+        </div>
+        <div>
+          <div class="hstat-n">$<em>0</em></div>
+          <div class="hstat-l">完整程序费用</div>
+        </div>
+        <div>
+          <div class="hstat-n">v<em>4</em></div>
+          <div class="hstat-l">支持 eCTD</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- App UI card -->
+    <div class="hero-visual reveal">
+      <div class="app-card">
+        <div class="app-card-bar">
+          <div class="app-dot ad-r"></div>
+          <div class="app-dot ad-y"></div>
+          <div class="app-dot ad-g"></div>
+          <div class="app-url">Atomic.eCTD — Validation Dashboard</div>
+        </div>
+        <div data-svg="hero"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-item"><div class="strip-dot"></div><strong>EU EMA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>US FDA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>Health Canada</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>PMDA 日本</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>ANVISA 巴西</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>TGA 澳大利亚</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>COFEPRIS 墨西哥</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>SAHPRA · SFDA · JFDA</strong></div>
+</div>
+
+<!-- FEATURES -->
+<section id="features" class="s-white">
+  <div class="section-inner">
+    <div class="s-head reveal">
+      <div class="chip label"><div class="chip-dot"></div>核心功能</div>
+      <h2>注册事务专业人员所需的一切</h2>
+      <p>专为精确、快速和可靠而打造——没有企业级软件的高昂价格，也没有其复杂性。</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
+        <h3>多地区验证</h3>
+        <p>在同一界面中同时按 11 个监管机构的标准进行检查——EU EMA、US FDA、Health Canada、日本 PMDA、ANVISA、TGA 等。</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        <h3>专业报告</h3>
+        <p>以 TXT、CSV、HTML 和 PDF 格式导出验证报告。结果清晰、结构规范，可直接与团队共享或附在客户申报资料中。</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>交互式 eCTD 查看器</h3>
+        <p>通过直观的树形视图浏览资料结构，跨序列跟踪文档生命周期，并即时预览 PDF——一切都在一个窗口内完成。</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <h3>无需安装配置</h3>
+        <p>无需安装程序，无需配置，无需提交 IT 工单。下载、运行即可立即开始验证。首次启动后可完全离线运行。</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
+        <h3>基于数据库的可靠性</h3>
+        <p>完整版采用稳健的数据库后端，即使面对大型资料和包含多个序列的复杂申报，也能保持稳定性能。</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <h3>完整的生命周期管理</h3>
+        <p>完整版提供智能序列创建向导，帮助您从零开始构建新的 eCTD 序列，并在每一步都保持合规。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- WHY ATOMIC -->
+<section class="s-alt" id="why-atomic">
+  <div class="section-inner">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1100px;margin:0 auto;">
+
+      <!-- Left: explanation -->
+      <div class="reveal">
+        <div class="chip label"><div class="chip-dot"></div>名称由来</div>
+        <h2>为何名为 <em>Atomic.</em>eCTD？</h2>
+        <p style="font-size:17px;color:var(--muted);font-weight:300;line-height:1.75;margin:1rem 0 1.5rem;">
+          这个名称包含两层相辅相成的含义——一层来自计算机科学，一层来自化学——两者都是有意为之。
+        </p>
+
+        <!-- Meaning 1 -->
+        <div style="display:flex;gap:16px;margin-bottom:1.75rem;">
+          <div style="width:40px;height:40px;border-radius:10px;background:var(--forest-bg);border:1px solid var(--forest-bd);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="var(--forest)" stroke="none"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">原子性数据库操作</div>
+            <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;">在计算机科学中，<em style="font-style:italic;color:var(--ink-2);">原子性</em>操作要么完整执行，要么完全不执行——不存在写了一半、已损坏的中间状态。Atomic.eCTD 中的每一次读取、写入、迁移和编译，都是具备这一保证的单个数据库事务。即使出现问题，也不会留下任何损坏。对于数据完整性不容妥协的监管申报而言，这是其他一切功能的基础。</p>
+          </div>
+        </div>
+
+        <!-- Meaning 2 -->
+        <div style="display:flex;gap:16px;margin-bottom:1.75rem;">
+          <div style="width:40px;height:40px;border-radius:10px;background:var(--amber-bg);border:1px solid var(--amber-bd);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">原子——不可分割的单位</div>
+            <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;">在化学中，原子是保持元素特性的最小单位。eCTD 序列也是如此：它是监管申报中基本的、不可分割的单位——一个完整且自成一体的数据包，要么作为有效的整体存在，要么根本不存在。轨道造型的标志并非装饰，而是对本软件处理您数据方式的精确比喻。</p>
+          </div>
+        </div>
+
+        <!-- Practical upshot -->
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--forest);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:1rem 1.25rem;">
+          <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;margin:0;">
+            <strong style="font-weight:500;color:var(--ink);">实际效果：</strong>草稿数量从数据库统计，而非扫描文件系统。所有数据集中保存在一个备份位置。旧文件在首次访问时会自动、安全地迁移。该架构已为版本管理、共享和模板功能做好准备——因为原子性事务让这些功能能够可靠、简便地实现。
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: visual diagram -->
+      <div class="reveal" style="display:flex;justify-content:center;">
+        <div data-svg="atom"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- REGIONS -->
+<section id="regions">
+  <div class="section-inner">
+    <div class="s-head s-center reveal">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>全球覆盖</div>
+      <h2>一个工具，十一个监管机构。</h2>
+      <p>在您开展业务的每个地区，使用统一的工作流程和同一份许可证。无需在多个工具之间来回切换。</p>
+    </div>
+    <div class="reg-grid reveal">
+      <div class="reg-card"><span class="reg-flag">🇪🇺</span><div class="reg-name">欧盟</div><div class="reg-auth">EMA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇺🇸</span><div class="reg-name">美国</div><div class="reg-auth">FDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇨🇦</span><div class="reg-name">加拿大</div><div class="reg-auth">Health Canada</div></div>
+      <div class="reg-card"><span class="reg-flag">🇯🇵</span><div class="reg-name">日本</div><div class="reg-auth">PMDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇧🇷</span><div class="reg-name">巴西</div><div class="reg-auth">ANVISA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇦🇺</span><div class="reg-name">澳大利亚</div><div class="reg-auth">TGA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇲🇽</span><div class="reg-name">墨西哥</div><div class="reg-auth">COFEPRIS</div></div>
+      <div class="reg-card"><span class="reg-flag">🇿🇦</span><div class="reg-name">南非</div><div class="reg-auth">SAHPRA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇸🇦</span><div class="reg-name">沙特阿拉伯 / 海合会</div><div class="reg-auth">SFDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇹🇭</span><div class="reg-name">泰国</div><div class="reg-auth">泰国 FDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇯🇴</span><div class="reg-name">约旦</div><div class="reg-auth">JFDA</div></div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- V4 SECTION -->
+<section class="s-alt">
+  <div class="v4-grid">
+    <div class="v4-text reveal">
+      <div class="chip label"><div class="chip-dot"></div>面向未来</div>
+      <h2>eCTD v4 已经到来。您准备好了吗？</h2>
+      <div class="v4-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        日本（PMDA）自 2023 年起已强制实施
+      </div>
+      <p>eCTD v4（Regulated Product Submission 格式）正在改变全球申报资料的结构。日本率先强制实施，其他监管机构也将陆续跟进。</p>
+      <p>Atomic.eCTD 基于现代化、易于维护的架构构建，并拥有积极的开发路线图，确保您的工具随每一次法规变化自动保持最新。</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem;">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary">申请免费下载</a>
+        <a href="#contact" class="btn-ghost">咨询 IQ/OQ 包</a>
+      </div>
+    </div>
+    <div class="v4-visual reveal">
+      <div data-svg="v4"></div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- EDITIONS -->
+<section id="editions" class="s-white">
+  <div class="section-inner">
+    <div class="s-head s-center reveal">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>获取方式与价格</div>
+      <h2>功能完整，完全免费。</h2>
+      <p>测试阶段期间，Atomic.eCTD 完整程序——查看器、验证器<em>以及</em>编译器——均可免费使用。唯一的付费选项是我们为 GMP 监管场所设计的 IQ/OQ 文档及验证环境包。</p>
+    </div>
+
+    <!-- Testing phase banner -->
+    <div class="reveal" style="background:var(--forest-bg);border:1.5px solid var(--forest-bd);border-radius:var(--r);padding:1.5rem 2rem;margin-bottom:2rem;display:flex;align-items:flex-start;gap:16px;max-width:860px;margin-left:auto;margin-right:auto;margin-bottom:2rem;">
+      <div style="width:36px;height:36px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">目前处于测试阶段</div>
+        <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;margin:0;">在完成测试之前，我们免费提供完整的 Atomic.eCTD 程序（包括 eCTD 编译器）。请用企业邮箱给我们写信，我们将把下载链接发送给您。欢迎在实际工作中充分试用本软件的注册事务专业人员提出反馈意见。</p>
+      </div>
+    </div>
+
+    <div class="ed-grid reveal" style="max-width:860px;margin:0 auto;">
+      <!-- Free full program -->
+      <div class="ed-card ed-full" style="border-color:var(--forest-bd);">
+        <span class="ed-tag et-paid" style="background:var(--forest-bg);color:var(--forest);border:1px solid var(--forest-bd);">免费 — 测试阶段</span>
+        <h3>完整程序</h3>
+        <div class="ed-price" style="color:var(--forest);">$0 <span>/ 许可证</span></div>
+        <p class="ed-sub">完整的 eCTD 套件——查看器、验证器和编译器——功能齐全，没有任何限制。请用企业邮箱给我们写信以获取下载链接。</p>
+        <ul class="f-list">
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>eCTD 查看器 — 完整的资料导航</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>按 11 个以上监管机构标准验证</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>eCTD 编译器 — 创建新序列</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>完整的文档生命周期跟踪</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>报告导出：TXT、CSV、HTML、PDF</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>基于数据库，支持大型资料</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>无需安装配置 — 下载即可运行</li>
+          <li><span class="ck ck-n"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><span style="color:var(--faint)">IQ/OQ 确认文档</span></li>
+          <li><span class="ck ck-n"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><span style="color:var(--faint)">用户级访问控制和审计追踪</span></li>
+        </ul>
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary" style="width:100%;justify-content:center;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          申请免费下载
+        </a>
+      </div>
+
+      <!-- IQ/OQ Validated -->
+      <div class="ed-card ed-lite" style="border-color:var(--amber-bd);">
+        <span class="ed-tag" style="background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-bd);">GMP / 已验证环境</span>
+        <h3>IQ/OQ 包</h3>
+        <div class="ed-price" style="color:var(--amber);">价格 <span>请咨询</span></div>
+        <p class="ed-sub">适用于遵循 GxP 要求、需要在受监管环境中使用经过正式确认软件的制药企业。</p>
+        <ul class="f-list">
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>包含免费完整程序的全部功能</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>安装确认（IQ）文档</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>运行确认（OQ）方案和报告</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>用户级访问控制和角色管理</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>符合 GxP/21 CFR Part 11 要求的审计追踪</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>开发团队提供专属支持</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>一次性购买 — 终身更新</li>
+        </ul>
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD IQ/OQ Package Enquiry" class="btn-ghost" style="width:100%;justify-content:center;border-color:var(--amber-bd);color:var(--amber);">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          联系我们
+        </a>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:1.75rem;font-size:14px;color:var(--faint);max-width:620px;margin-left:auto;margin-right:auto;" class="reveal">
+      如需获取下载链接，只需使用企业邮箱<a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" style="color:var(--forest);text-decoration:none;">给我们写信</a>。我们会尽快回复，并附上链接和入门说明。
+    </p>
+  </div>
+</section>
+
+<hr>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap reveal">
+    <div class="contact-card">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>联系我们</div>
+      <h2>申请免费下载。</h2>
+      <p>请用企业邮箱给我们写信，我们将把下载链接连同入门说明一并发送给您。也欢迎您提出反馈意见、技术问题以及有关 IQ/OQ 确认包的咨询。</p>
+      <div class="contact-pills">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="cpill" style="background:var(--forest-bg);border-color:var(--forest-bd);color:var(--forest);font-weight:500;">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          申请下载 — sg@sgslab.com
+        </a>
+      </div>
+      <div style="background:var(--cream-2);border:1px solid var(--border);border-radius:var(--r-sm);padding:12px 20px;margin-bottom:1.75rem;font-size:13px;color:var(--muted);display:inline-flex;align-items:flex-start;gap:10px;text-align:left;max-width:460px;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        请使用<strong style="color:var(--ink);font-weight:500;">企业或机构邮箱地址</strong>与我们联系。我们不会向个人邮箱账户（Gmail、Hotmail、Yahoo 等）发送下载链接。
+      </div>
+      <br>
+      <div class="contact-pills">
+        <a href="mailto:sg@sgslab.com" class="cpill">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          sg@sgslab.com
+        </a>
+        <div class="cpill">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          保加利亚索非亚
+        </div>
+      </div>
+      <p class="addr">SG Pharmaceuticals Limited<br>Cherni Vrah 43A · 1407 Sofia, Bulgaria</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-brand">Atomic.<em>eCTD</em></div>
+  <div class="f-copy">© 2026 Atomic.eCTD。保留所有权利。</div>
+  <div class="f-co">SG Pharmaceuticals Limited<br>保加利亚索非亚</div>
+</footer>
+
+<script>window.T={atomTitle:'原子性事务模型',viewer:'查看器',readOnly:'只读',validator:'验证器',atomicCheck:'原子性检查',compiler:'编译器',atomicWrite:'原子性写入',reports:'报告',consistentRead:'一致性读取',guarantee:'保证',guaranteeText:'要么全部完成，要么完全不做。'};</script>
+<script src="/assets/site.js"></script>
+</body>
+</html>
