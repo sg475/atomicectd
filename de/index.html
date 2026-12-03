@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atomic.eCTD — Kostenloser eCTD-Viewer, -Validator & -Compiler</title>
+<meta name="description" content="eCTD-Einreichungen für über 11 Zulassungsbehörden validieren, anzeigen und erstellen. Kostenlos während der Testphase.">
+<link rel="alternate" hreflang="en" href="https://atomicectd.com/">
+<link rel="alternate" hreflang="bg" href="https://atomicectd.com/bg/">
+<link rel="alternate" hreflang="de" href="https://atomicectd.com/de/">
+<link rel="alternate" hreflang="fr" href="https://atomicectd.com/fr/">
+<link rel="alternate" hreflang="ja" href="https://atomicectd.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://atomicectd.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://atomicectd.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/de/">
+    <div class="logo-mark">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="3" fill="#1A5C45"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.55" fill="none"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.35" fill="none" transform="rotate(60 16 16)"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.35" fill="none" transform="rotate(120 16 16)"/>
+        <circle cx="16" cy="4" r="1.8" fill="#B8711A" opacity="0.8"/>
+        <circle cx="27" cy="10" r="1.4" fill="#1A5C45" opacity="0.7"/>
+        <circle cx="5" cy="22" r="1.4" fill="#1A5C45" opacity="0.7"/>
+      </svg>
+    </div>
+    <span class="nav-brand">Atomic.<em>eCTD</em></span>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#features">Funktionen</a></li>
+      <li><a href="#why-atomic">Warum Atomic.eCTD?</a></li>
+      <li><a href="#regions">Regionen</a></li>
+      <li><a href="#editions">Editionen</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+      <li><a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="nav-cta">Download anfordern</a></li>
+    </ul>
+    <div class="lang-switch">
+      <a href="/" hreflang="en">EN</a><a href="/bg/" hreflang="bg">BG</a><a href="/de/" hreflang="de" class="on">DE</a><a href="/fr/" hreflang="fr">FR</a><a href="/ja/" hreflang="ja">日本語</a><a href="/ko/" hreflang="ko">한국어</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg-circle" style="width:700px;height:700px;top:-200px;right:-200px;"></div>
+  <div class="hero-bg-circle" style="width:400px;height:400px;bottom:-100px;left:-100px;background:radial-gradient(ellipse,rgba(184,113,26,0.05) 0%,transparent 70%);"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="chip label">
+        <div class="chip-dot"></div>
+        Kostenlos in der Testphase — Zugang mit Ihrer geschäftlichen E-Mail anfordern
+      </div>
+      <h1>
+        Die komplette eCTD-Suite.<br>
+        <em>Völlig kostenlos.</em>
+      </h1>
+      <p class="hero-sub">
+        Validieren, anzeigen <em style="font-style:italic;color:var(--ink);">und kompilieren</em> Sie eCTD-Einreichungen für über 11 Zulassungsbehörden — kostenlos während unserer Testphase. Schreiben Sie uns von Ihrer geschäftlichen E-Mail-Adresse, und wir senden Ihnen den Download-Link direkt zu.
+      </p>
+      <div class="hero-actions">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Kostenlosen Download anfordern
+        </a>
+        <a href="#editions" class="btn-ghost">
+          Leistungsumfang ansehen
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hstat-n">11<em>+</em></div>
+          <div class="hstat-l">Zulassungsregionen</div>
+        </div>
+        <div>
+          <div class="hstat-n"><em>3</em></div>
+          <div class="hstat-l">Werkzeuge in einem</div>
+        </div>
+        <div>
+          <div class="hstat-n">$<em>0</em></div>
+          <div class="hstat-l">Kosten des Vollprogramms</div>
+        </div>
+        <div>
+          <div class="hstat-n">v<em>4</em></div>
+          <div class="hstat-l">eCTD-bereit</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- App UI card -->
+    <div class="hero-visual reveal">
+      <div class="app-card">
+        <div class="app-card-bar">
+          <div class="app-dot ad-r"></div>
+          <div class="app-dot ad-y"></div>
+          <div class="app-dot ad-g"></div>
+          <div class="app-url">Atomic.eCTD — Validation Dashboard</div>
+        </div>
+        <div data-svg="hero"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-item"><div class="strip-dot"></div><strong>EU EMA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>US FDA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>Health Canada</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>PMDA Japan</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>ANVISA Brasilien</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>TGA Australien</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>COFEPRIS Mexiko</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>SAHPRA · SFDA · JFDA</strong></div>
+</div>
+
+<!-- FEATURES -->
+<section id="features" class="s-white">
+  <div class="section-inner">
+    <div class="s-head reveal">
+      <div class="chip label"><div class="chip-dot"></div>Kernfunktionen</div>
+      <h2>Alles, was Regulatory-Affairs-Profis brauchen</h2>
+      <p>Entwickelt für Präzision, Geschwindigkeit und Zuverlässigkeit — ohne Enterprise-Preis und ohne Komplexität.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
+        <h3>Validierung für mehrere Regionen</h3>
+        <p>Prüfen Sie gleichzeitig gegen 11 Zulassungsbehörden — EU EMA, US FDA, Health Canada, PMDA Japan, ANVISA, TGA und weitere — über eine einzige Oberfläche.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        <h3>Professionelle Berichte</h3>
+        <p>Exportieren Sie Validierungsberichte als TXT, CSV, HTML und PDF. Saubere, strukturierte Ergebnisse, bereit zur Weitergabe an Ihr Team oder als Anlage zu einer Kundeneinreichung.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>Interaktiver eCTD-Viewer</h3>
+        <p>Navigieren Sie mit einer intuitiven Baumansicht durch die Dossierstruktur, verfolgen Sie den Lebenszyklus der Dokumente über alle Sequenzen hinweg und zeigen Sie PDFs sofort an — alles in einem Fenster.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <h3>Keine Einrichtung</h3>
+        <p>Kein Installationsprogramm, keine Konfiguration, keine IT-Tickets. Herunterladen, starten und sofort validieren. Nach dem ersten Start vollständig offline nutzbar.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
+        <h3>Zuverlässigkeit durch Datenbank</h3>
+        <p>Die Vollversion läuft auf einem robusten Datenbank-Backend und bietet auch bei großen Dossiers und komplexen Einreichungen mit vielen Sequenzen gleichbleibende Leistung.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <h3>Vollständiges Lifecycle-Management</h3>
+        <p>Die Vollversion bietet intelligente Assistenten zur Sequenzerstellung, mit denen Sie neue eCTD-Sequenzen von Grund auf erstellen und dabei in jedem Schritt konform bleiben.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- WHY ATOMIC -->
+<section class="s-alt" id="why-atomic">
+  <div class="section-inner">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1100px;margin:0 auto;">
+
+      <!-- Left: explanation -->
+      <div class="reveal">
+        <div class="chip label"><div class="chip-dot"></div>Der Name erklärt</div>
+        <h2>Warum <em>Atomic.</em>eCTD?</h2>
+        <p style="font-size:17px;color:var(--muted);font-weight:300;line-height:1.75;margin:1rem 0 1.5rem;">
+          Der Name hat zwei Bedeutungen, die sich gegenseitig verstärken — eine aus der Informatik, eine aus der Chemie — und beide sind gewollt.
+        </p>
+
+        <!-- Meaning 1 -->
+        <div style="display:flex;gap:16px;margin-bottom:1.75rem;">
+          <div style="width:40px;height:40px;border-radius:10px;background:var(--forest-bg);border:1px solid var(--forest-bd);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="var(--forest)" stroke="none"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">Atomare Datenbankoperationen</div>
+            <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;">In der Informatik wird eine <em style="font-style:italic;color:var(--ink-2);">atomare</em> Operation entweder vollständig oder gar nicht ausgeführt — es gibt keinen halb geschriebenen, beschädigten Zwischenzustand. Jeder Lese- und Schreibvorgang, jede Migration und jede Kompilierung in Atomic.eCTD ist eine einzelne Datenbanktransaktion mit dieser Garantie. Geht etwas schief, bleibt nichts beschädigt zurück. Für Zulassungseinreichungen, bei denen Datenintegrität nicht verhandelbar ist, ist dies das Fundament für alles andere.</p>
+          </div>
+        </div>
+
+        <!-- Meaning 2 -->
+        <div style="display:flex;gap:16px;margin-bottom:1.75rem;">
+          <div style="width:40px;height:40px;border-radius:10px;background:var(--amber-bg);border:1px solid var(--amber-bd);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">Das Atom als unteilbare Einheit</div>
+            <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;">In der Chemie ist das Atom die kleinste Einheit, die die Identität eines Elements bewahrt. Mit einer eCTD-Sequenz verhält es sich ebenso: Sie ist die grundlegende, unteilbare Einheit einer Zulassungseinreichung — ein vollständiges, in sich geschlossenes Paket, das entweder als gültiges Ganzes existiert oder gar nicht. Das Orbital-Logo ist keine Dekoration, sondern eine präzise Metapher dafür, wie die Software mit Ihren Daten umgeht.</p>
+          </div>
+        </div>
+
+        <!-- Practical upshot -->
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--forest);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:1rem 1.25rem;">
+          <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;margin:0;">
+            <strong style="font-weight:500;color:var(--ink);">In der Praxis:</strong> Entwürfe werden aus der Datenbank gezählt, nicht aus dem Dateisystem gescannt. Alle Daten liegen an einem einzigen Sicherungsort. Altdateien werden beim ersten Zugriff automatisch und sicher migriert. Die Architektur ist bereit für Versionierung, Freigaben und Vorlagen — denn atomare Transaktionen machen deren zuverlässige Umsetzung einfach.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: visual diagram -->
+      <div class="reveal" style="display:flex;justify-content:center;">
+        <div data-svg="atom"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- REGIONS -->
+<section id="regions">
+  <div class="section-inner">
+    <div class="s-head s-center reveal">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>Weltweite Abdeckung</div>
+      <h2>Ein Werkzeug. Elf Behörden.</h2>
+      <p>Einheitlicher Arbeitsablauf und eine einzige Lizenz für jede Region, in der Sie tätig sind. Kein Jonglieren mit separaten Werkzeugen.</p>
+    </div>
+    <div class="reg-grid reveal">
+      <div class="reg-card"><span class="reg-flag">🇪🇺</span><div class="reg-name">Europäische Union</div><div class="reg-auth">EMA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇺🇸</span><div class="reg-name">Vereinigte Staaten</div><div class="reg-auth">FDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇨🇦</span><div class="reg-name">Kanada</div><div class="reg-auth">Health Canada</div></div>
+      <div class="reg-card"><span class="reg-flag">🇯🇵</span><div class="reg-name">Japan</div><div class="reg-auth">PMDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇧🇷</span><div class="reg-name">Brasilien</div><div class="reg-auth">ANVISA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇦🇺</span><div class="reg-name">Australien</div><div class="reg-auth">TGA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇲🇽</span><div class="reg-name">Mexiko</div><div class="reg-auth">COFEPRIS</div></div>
+      <div class="reg-card"><span class="reg-flag">🇿🇦</span><div class="reg-name">Südafrika</div><div class="reg-auth">SAHPRA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇸🇦</span><div class="reg-name">Saudi-Arabien / GCC</div><div class="reg-auth">SFDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇹🇭</span><div class="reg-name">Thailand</div><div class="reg-auth">FDA Thailand</div></div>
+      <div class="reg-card"><span class="reg-flag">🇯🇴</span><div class="reg-name">Jordanien</div><div class="reg-auth">JFDA</div></div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- V4 SECTION -->
+<section class="s-alt">
+  <div class="v4-grid">
+    <div class="v4-text reveal">
+      <div class="chip label"><div class="chip-dot"></div>Zukunftssicher</div>
+      <h2>eCTD v4 ist da. Sind Sie vorbereitet?</h2>
+      <div class="v4-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        In Japan (PMDA) bereits seit 2023 verpflichtend
+      </div>
+      <p>eCTD v4 — das Format Regulated Product Submission — verändert weltweit die Struktur von Einreichungen. Japan hat es als Erstes verpflichtend gemacht. Weitere Behörden werden folgen.</p>
+      <p>Atomic.eCTD basiert auf einer modernen, wartbaren Architektur mit aktiver Entwicklungs-Roadmap, sodass Ihre Werkzeuge bei jeder regulatorischen Änderung automatisch aktuell bleiben.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem;">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary">Kostenlosen Download anfordern</a>
+        <a href="#contact" class="btn-ghost">Anfrage zum IQ/OQ-Paket</a>
+      </div>
+    </div>
+    <div class="v4-visual reveal">
+      <div data-svg="v4"></div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- EDITIONS -->
+<section id="editions" class="s-white">
+  <div class="section-inner">
+    <div class="s-head s-center reveal">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>Verfügbarkeit &amp; Preise</div>
+      <h2>Voll funktionsfähig. Völlig kostenlos.</h2>
+      <p>Während unserer Testphase steht das gesamte Atomic.eCTD-Programm — Viewer, Validator <em>und</em> Compiler — kostenlos zur Verfügung. Kostenpflichtig ist nur unser IQ/OQ-Dokumentationspaket für validierte Umgebungen, ausgelegt für GMP-regulierte Betriebe.</p>
+    </div>
+
+    <!-- Testing phase banner -->
+    <div class="reveal" style="background:var(--forest-bg);border:1.5px solid var(--forest-bd);border-radius:var(--r);padding:1.5rem 2rem;margin-bottom:2rem;display:flex;align-items:flex-start;gap:16px;max-width:860px;margin-left:auto;margin-right:auto;margin-bottom:2rem;">
+      <div style="width:36px;height:36px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">Derzeit in der Testphase</div>
+        <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;margin:0;">Wir stellen das vollständige Atomic.eCTD-Programm — einschließlich des eCTD-Compilers — kostenlos zur Verfügung, solange wir die Tests abschließen. Schreiben Sie uns von Ihrer geschäftlichen E-Mail-Adresse, und wir senden Ihnen den Download-Link. Wir freuen uns über Rückmeldungen von Regulatory-Affairs-Fachleuten, die die Software auf Herz und Nieren prüfen.</p>
+      </div>
+    </div>
+
+    <div class="ed-grid reveal" style="max-width:860px;margin:0 auto;">
+      <!-- Free full program -->
+      <div class="ed-card ed-full" style="border-color:var(--forest-bd);">
+        <span class="ed-tag et-paid" style="background:var(--forest-bg);color:var(--forest);border:1px solid var(--forest-bd);">KOSTENLOS — TESTPHASE</span>
+        <h3>Vollprogramm</h3>
+        <div class="ed-price" style="color:var(--forest);">$0 <span>/ Lizenz</span></div>
+        <p class="ed-sub">Die komplette eCTD-Suite — Viewer, Validator und Compiler — voll funktionsfähig, ohne Einschränkungen. Schreiben Sie uns von Ihrer geschäftlichen E-Mail-Adresse, um den Download-Link zu erhalten.</p>
+        <ul class="f-list">
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>eCTD-Viewer — vollständige Dossier-Navigation</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Validierung für über 11 Zulassungsbehörden</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>eCTD-Compiler — neue Sequenzen erstellen</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Vollständige Verfolgung des Dokumentlebenszyklus</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Berichtsexport: TXT, CSV, HTML, PDF</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Datenbankbasiert für große Dossiers</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Keine Einrichtung — herunterladen und starten</li>
+          <li><span class="ck ck-n"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><span style="color:var(--faint)">IQ/OQ-Qualifizierungsdokumentation</span></li>
+          <li><span class="ck ck-n"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><span style="color:var(--faint)">Benutzerbezogene Zugriffskontrolle &amp; Audit-Trail</span></li>
+        </ul>
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary" style="width:100%;justify-content:center;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Kostenlosen Download anfordern
+        </a>
+      </div>
+
+      <!-- IQ/OQ Validated -->
+      <div class="ed-card ed-lite" style="border-color:var(--amber-bd);">
+        <span class="ed-tag" style="background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-bd);">GMP / VALIDIERTE UMGEBUNGEN</span>
+        <h3>IQ/OQ-Paket</h3>
+        <div class="ed-price" style="color:var(--amber);">Preis <span>auf Anfrage</span></div>
+        <p class="ed-sub">Für pharmazeutische Unternehmen mit GxP-Anforderungen, die formal qualifizierte Software in ihrer regulierten Umgebung benötigen.</p>
+        <ul class="f-list">
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>Alles aus dem kostenlosen Vollprogramm</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>Dokumentation zur Installationsqualifizierung (IQ)</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>Protokoll &amp; Bericht zur Funktionsqualifizierung (OQ)</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>Benutzerbezogene Zugriffskontrolle &amp; Rollenverwaltung</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>Audit-Trail für GxP- und 21 CFR Part 11-Konformität</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>Persönlicher Support durch das Entwicklungsteam</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>Einmalkauf — lebenslange Updates</li>
+        </ul>
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD IQ/OQ Package Enquiry" class="btn-ghost" style="width:100%;justify-content:center;border-color:var(--amber-bd);color:var(--amber);">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Kontakt aufnehmen
+        </a>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:1.75rem;font-size:14px;color:var(--faint);max-width:620px;margin-left:auto;margin-right:auto;" class="reveal">
+      Um den Download-Link zu erhalten, <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" style="color:var(--forest);text-decoration:none;">schreiben Sie uns</a> einfach von Ihrer geschäftlichen E-Mail-Adresse. Wir antworten umgehend mit dem Link und Hinweisen zum Einstieg.
+    </p>
+  </div>
+</section>
+
+<hr>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap reveal">
+    <div class="contact-card">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>Kontakt</div>
+      <h2>Fordern Sie Ihren kostenlosen Download an.</h2>
+      <p>Schreiben Sie uns von Ihrer geschäftlichen E-Mail-Adresse, und wir senden Ihnen den Download-Link zusammen mit Hinweisen zum Einstieg. Wir freuen uns auch über Feedback, technische Fragen und Anfragen zum IQ/OQ-Qualifizierungspaket.</p>
+      <div class="contact-pills">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="cpill" style="background:var(--forest-bg);border-color:var(--forest-bd);color:var(--forest);font-weight:500;">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Download anfordern — sg@sgslab.com
+        </a>
+      </div>
+      <div style="background:var(--cream-2);border:1px solid var(--border);border-radius:var(--r-sm);padding:12px 20px;margin-bottom:1.75rem;font-size:13px;color:var(--muted);display:inline-flex;align-items:flex-start;gap:10px;text-align:left;max-width:460px;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Bitte schreiben Sie von einer <strong style="color:var(--ink);font-weight:500;">geschäftlichen oder institutionellen E-Mail-Adresse</strong>. An private E-Mail-Konten (Gmail, Hotmail, Yahoo usw.) senden wir keine Download-Links.
+      </div>
+      <br>
+      <div class="contact-pills">
+        <a href="mailto:sg@sgslab.com" class="cpill">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          sg@sgslab.com
+        </a>
+        <div class="cpill">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Sofia, Bulgarien
+        </div>
+      </div>
+      <p class="addr">SG Pharmaceuticals Limited<br>Cherni Vrah 43A · 1407 Sofia, Bulgarien</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-brand">Atomic.<em>eCTD</em></div>
+  <div class="f-copy">© 2026 Atomic.eCTD. Alle Rechte vorbehalten.</div>
+  <div class="f-co">SG Pharmaceuticals Limited<br>Sofia, Bulgarien</div>
+</footer>
+
+<script>window.T={atomTitle:'Atomares Transaktionsmodell',viewer:'Viewer',readOnly:'nur lesen',validator:'Validator',atomicCheck:'atomare Prüfung',compiler:'Compiler',atomicWrite:'atomar schreiben',reports:'Berichte',consistentRead:'konsistent lesen',guarantee:'GARANTIE',guaranteeText:'Vollständig oder gar nicht. Nie halb fertig.'};</script>
+<script src="/assets/site.js"></script>
+</body>
+</html>
