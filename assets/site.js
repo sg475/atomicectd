@@ -2,6 +2,13 @@
 var T = window.T || {};
 function t(k, d){ return T[k] || d; }
 
+var ls = document.querySelector('.lang-switch');
+if (ls && !ls.querySelector('a[hreflang="zh"]')) {
+  var za = document.createElement('a');
+  za.href = '/zh/'; za.hreflang = 'zh'; za.textContent = '中文';
+  ls.appendChild(za);
+}
+
 var SVG = {};
 
 SVG.hero = function(){ return `<svg viewBox="0 0 520 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
