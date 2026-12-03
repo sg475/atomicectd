@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atomic.eCTD — 무료 eCTD 뷰어·검증기·컴파일러</title>
+<meta name="description" content="11개 이상 규제 기관의 eCTD 제출 자료를 검증하고, 열람하고, 작성하세요. 테스트 기간 동안 무료입니다.">
+<link rel="alternate" hreflang="en" href="https://atomicectd.com/">
+<link rel="alternate" hreflang="bg" href="https://atomicectd.com/bg/">
+<link rel="alternate" hreflang="de" href="https://atomicectd.com/de/">
+<link rel="alternate" hreflang="fr" href="https://atomicectd.com/fr/">
+<link rel="alternate" hreflang="ja" href="https://atomicectd.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://atomicectd.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://atomicectd.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/ko/">
+    <div class="logo-mark">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="3" fill="#1A5C45"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.55" fill="none"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.35" fill="none" transform="rotate(60 16 16)"/>
+        <ellipse cx="16" cy="16" rx="12" ry="4.5" stroke="#1A5C45" stroke-width="1.3" stroke-opacity="0.35" fill="none" transform="rotate(120 16 16)"/>
+        <circle cx="16" cy="4" r="1.8" fill="#B8711A" opacity="0.8"/>
+        <circle cx="27" cy="10" r="1.4" fill="#1A5C45" opacity="0.7"/>
+        <circle cx="5" cy="22" r="1.4" fill="#1A5C45" opacity="0.7"/>
+      </svg>
+    </div>
+    <span class="nav-brand">Atomic.<em>eCTD</em></span>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#features">기능</a></li>
+      <li><a href="#why-atomic">왜 Atomic.eCTD인가?</a></li>
+      <li><a href="#regions">지역</a></li>
+      <li><a href="#editions">에디션</a></li>
+      <li><a href="#contact">문의</a></li>
+      <li><a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="nav-cta">다운로드 신청</a></li>
+    </ul>
+    <div class="lang-switch">
+      <a href="/" hreflang="en">EN</a><a href="/bg/" hreflang="bg">BG</a><a href="/de/" hreflang="de">DE</a><a href="/fr/" hreflang="fr">FR</a><a href="/ja/" hreflang="ja">日本語</a><a href="/ko/" hreflang="ko" class="on">한국어</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg-circle" style="width:700px;height:700px;top:-200px;right:-200px;"></div>
+  <div class="hero-bg-circle" style="width:400px;height:400px;bottom:-100px;left:-100px;background:radial-gradient(ellipse,rgba(184,113,26,0.05) 0%,transparent 70%);"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="chip label">
+        <div class="chip-dot"></div>
+        테스트 기간 무료 — 회사 이메일로 이용을 신청하세요
+      </div>
+      <h1>
+        완벽한 eCTD 제품군.<br>
+        <em>완전 무료.</em>
+      </h1>
+      <p class="hero-sub">
+        11개 이상의 규제 기관을 대상으로 eCTD 제출 자료를 검증하고, 열람하고<em style="font-style:italic;color:var(--ink);">, 작성까지</em> 하세요. 테스트 기간 동안은 무료입니다. 회사 이메일로 연락 주시면 다운로드 링크를 바로 보내 드립니다.
+      </p>
+      <div class="hero-actions">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          무료 다운로드 신청
+        </a>
+        <a href="#editions" class="btn-ghost">
+          포함 기능 보기
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hstat-n">11<em>+</em></div>
+          <div class="hstat-l">규제 지역</div>
+        </div>
+        <div>
+          <div class="hstat-n"><em>3</em></div>
+          <div class="hstat-l">가지 도구를 하나로</div>
+        </div>
+        <div>
+          <div class="hstat-n">$<em>0</em></div>
+          <div class="hstat-l">전체 프로그램 비용</div>
+        </div>
+        <div>
+          <div class="hstat-n">v<em>4</em></div>
+          <div class="hstat-l">eCTD 지원</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- App UI card -->
+    <div class="hero-visual reveal">
+      <div class="app-card">
+        <div class="app-card-bar">
+          <div class="app-dot ad-r"></div>
+          <div class="app-dot ad-y"></div>
+          <div class="app-dot ad-g"></div>
+          <div class="app-url">Atomic.eCTD — Validation Dashboard</div>
+        </div>
+        <div data-svg="hero"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-item"><div class="strip-dot"></div><strong>EU EMA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>US FDA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>Health Canada</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>일본 PMDA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>브라질 ANVISA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>호주 TGA</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>멕시코 COFEPRIS</strong></div>
+  <div class="strip-item"><div class="strip-dot"></div><strong>SAHPRA · SFDA · JFDA</strong></div>
+</div>
+
+<!-- FEATURES -->
+<section id="features" class="s-white">
+  <div class="section-inner">
+    <div class="s-head reveal">
+      <div class="chip label"><div class="chip-dot"></div>핵심 기능</div>
+      <h2>인허가 전문가에게 필요한 모든 것</h2>
+      <p>정확성, 속도, 신뢰성을 위해 설계되었습니다. 엔터프라이즈급 가격도, 복잡함도 없습니다.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
+        <h3>다지역 동시 검증</h3>
+        <p>EU EMA, US FDA, Health Canada, 일본 PMDA, ANVISA, TGA 등 11개 규제 기관의 기준으로 하나의 화면에서 동시에 검증합니다.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        <h3>전문적인 보고서</h3>
+        <p>검증 보고서를 TXT, CSV, HTML, PDF로 내보낼 수 있습니다. 팀과 공유하거나 고객 제출 자료에 첨부하기 좋은 깔끔하고 체계적인 결과물을 제공합니다.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>대화형 eCTD 뷰어</h3>
+        <p>직관적인 트리 보기로 자료 구조를 탐색하고, 시퀀스 전반의 문서 수명 주기를 추적하며, PDF를 즉시 미리 볼 수 있습니다. 모든 작업을 하나의 창에서 처리하세요.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <h3>설치 불필요</h3>
+        <p>설치 프로그램도, 설정도, IT 요청도 필요 없습니다. 다운로드하고 실행하면 바로 검증할 수 있습니다. 첫 실행 후에는 완전히 오프라인으로 작동합니다.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
+        <h3>데이터베이스 기반의 신뢰성</h3>
+        <p>정식 에디션은 견고한 데이터베이스 백엔드에서 실행되어, 대용량 자료와 여러 시퀀스로 구성된 복잡한 제출 자료에서도 일관된 성능을 유지합니다.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <h3>완전한 수명 주기 관리</h3>
+        <p>정식 에디션은 지능형 시퀀스 생성 마법사를 제공하여, 모든 단계에서 규정을 준수하면서 새로운 eCTD 시퀀스를 처음부터 작성할 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- WHY ATOMIC -->
+<section class="s-alt" id="why-atomic">
+  <div class="section-inner">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1100px;margin:0 auto;">
+
+      <!-- Left: explanation -->
+      <div class="reveal">
+        <div class="chip label"><div class="chip-dot"></div>이름의 의미</div>
+        <h2>왜 <em>Atomic.</em>eCTD인가?</h2>
+        <p style="font-size:17px;color:var(--muted);font-weight:300;line-height:1.75;margin:1rem 0 1.5rem;">
+          이 이름에는 서로를 뒷받침하는 두 가지 의미가 담겨 있습니다. 하나는 컴퓨터 과학에서, 다른 하나는 화학에서 왔으며, 둘 다 의도된 것입니다.
+        </p>
+
+        <!-- Meaning 1 -->
+        <div style="display:flex;gap:16px;margin-bottom:1.75rem;">
+          <div style="width:40px;height:40px;border-radius:10px;background:var(--forest-bg);border:1px solid var(--forest-bd);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="var(--forest)" stroke="none"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">원자적 데이터베이스 연산</div>
+            <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;">컴퓨터 과학에서 <em style="font-style:italic;color:var(--ink-2);">원자적</em> 연산이란 완전히 실행되거나 전혀 실행되지 않는 연산을 말합니다. 절반만 기록되거나 손상된 중간 상태는 존재하지 않습니다. Atomic.eCTD의 모든 읽기, 쓰기, 마이그레이션, 컴파일은 이러한 보장을 갖춘 단일 데이터베이스 트랜잭션으로 처리됩니다. 문제가 생겨도 손상된 채로 남는 것은 없습니다. 데이터 무결성이 타협할 수 없는 요건인 규제 제출에서, 이것이 다른 모든 기능의 토대입니다.</p>
+          </div>
+        </div>
+
+        <!-- Meaning 2 -->
+        <div style="display:flex;gap:16px;margin-bottom:1.75rem;">
+          <div style="width:40px;height:40px;border-radius:10px;background:var(--amber-bg);border:1px solid var(--amber-bd);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">나눌 수 없는 단위, 원자</div>
+            <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;">화학에서 원자는 원소의 고유한 성질을 유지하는 가장 작은 단위입니다. eCTD 시퀀스도 마찬가지로 규제 제출의 기본적이고 나눌 수 없는 단위입니다. 즉, 유효한 전체로 존재하거나 아예 존재하지 않는, 완결된 독립 패키지입니다. 궤도 모양의 로고는 장식이 아니라, 이 소프트웨어가 데이터를 다루는 방식을 정확하게 나타낸 은유입니다.</p>
+          </div>
+        </div>
+
+        <!-- Practical upshot -->
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--forest);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:1rem 1.25rem;">
+          <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;margin:0;">
+            <strong style="font-weight:500;color:var(--ink);">실제 효과:</strong> 초안은 파일 시스템을 검색하는 대신 데이터베이스에서 집계됩니다. 모든 데이터는 하나의 백업 위치에 보관됩니다. 기존 파일은 처음 접근할 때 자동으로 안전하게 마이그레이션됩니다. 원자적 트랜잭션 덕분에 버전 관리, 공유, 템플릿 기능도 안정적으로 구현할 수 있는 아키텍처입니다.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: visual diagram -->
+      <div class="reveal" style="display:flex;justify-content:center;">
+        <div data-svg="atom"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- REGIONS -->
+<section id="regions">
+  <div class="section-inner">
+    <div class="s-head s-center reveal">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>글로벌 지원</div>
+      <h2>하나의 도구. 11개 규제 기관.</h2>
+      <p>사업을 운영하는 모든 지역에서 일관된 워크플로와 하나의 라이선스를 사용하세요. 여러 도구를 오갈 필요가 없습니다.</p>
+    </div>
+    <div class="reg-grid reveal">
+      <div class="reg-card"><span class="reg-flag">🇪🇺</span><div class="reg-name">유럽연합</div><div class="reg-auth">EMA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇺🇸</span><div class="reg-name">미국</div><div class="reg-auth">FDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇨🇦</span><div class="reg-name">캐나다</div><div class="reg-auth">Health Canada</div></div>
+      <div class="reg-card"><span class="reg-flag">🇯🇵</span><div class="reg-name">일본</div><div class="reg-auth">PMDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇧🇷</span><div class="reg-name">브라질</div><div class="reg-auth">ANVISA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇦🇺</span><div class="reg-name">호주</div><div class="reg-auth">TGA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇲🇽</span><div class="reg-name">멕시코</div><div class="reg-auth">COFEPRIS</div></div>
+      <div class="reg-card"><span class="reg-flag">🇿🇦</span><div class="reg-name">남아프리카공화국</div><div class="reg-auth">SAHPRA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇸🇦</span><div class="reg-name">사우디아라비아 / GCC</div><div class="reg-auth">SFDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇹🇭</span><div class="reg-name">태국</div><div class="reg-auth">태국 FDA</div></div>
+      <div class="reg-card"><span class="reg-flag">🇯🇴</span><div class="reg-name">요르단</div><div class="reg-auth">JFDA</div></div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- V4 SECTION -->
+<section class="s-alt">
+  <div class="v4-grid">
+    <div class="v4-text reveal">
+      <div class="chip label"><div class="chip-dot"></div>미래 대비</div>
+      <h2>eCTD v4의 시대. 준비되셨나요?</h2>
+      <div class="v4-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        일본(PMDA)에서는 2023년부터 의무화
+      </div>
+      <p>eCTD v4(Regulated Product Submission 형식)는 전 세계 제출 자료의 구성 방식을 바꾸고 있습니다. 일본이 가장 먼저 의무화했으며, 다른 규제 기관들도 뒤따를 것입니다.</p>
+      <p>Atomic.eCTD는 활발한 개발 로드맵을 갖춘 현대적이고 유지보수가 쉬운 아키텍처로 구축되어, 규제가 바뀔 때마다 도구도 자동으로 최신 상태를 유지합니다.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem;">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary">무료 다운로드 신청</a>
+        <a href="#contact" class="btn-ghost">IQ/OQ 패키지 문의</a>
+      </div>
+    </div>
+    <div class="v4-visual reveal">
+      <div data-svg="v4"></div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- EDITIONS -->
+<section id="editions" class="s-white">
+  <div class="section-inner">
+    <div class="s-head s-center reveal">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>제공 방식 및 가격</div>
+      <h2>모든 기능을, 완전 무료로.</h2>
+      <p>테스트 기간 동안 뷰어, 검증기<em>, 그리고</em> 컴파일러를 포함한 Atomic.eCTD 전체 프로그램을 무료로 이용하실 수 있습니다. 유료 옵션은 GMP 규제 시설을 위해 설계된 IQ/OQ 문서 및 밸리데이션 환경 패키지뿐입니다.</p>
+    </div>
+
+    <!-- Testing phase banner -->
+    <div class="reveal" style="background:var(--forest-bg);border:1.5px solid var(--forest-bd);border-radius:var(--r);padding:1.5rem 2rem;margin-bottom:2rem;display:flex;align-items:flex-start;gap:16px;max-width:860px;margin-left:auto;margin-right:auto;margin-bottom:2rem;">
+      <div style="width:36px;height:36px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--ink);margin-bottom:0.3rem;">현재 테스트 기간</div>
+        <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.65;margin:0;">테스트를 마칠 때까지 eCTD 컴파일러를 포함한 Atomic.eCTD 전체 프로그램을 무료로 제공합니다. 회사 이메일로 연락 주시면 다운로드 링크를 보내 드립니다. 소프트웨어를 실무에서 철저히 사용해 보신 인허가 전문가분들의 의견을 환영합니다.</p>
+      </div>
+    </div>
+
+    <div class="ed-grid reveal" style="max-width:860px;margin:0 auto;">
+      <!-- Free full program -->
+      <div class="ed-card ed-full" style="border-color:var(--forest-bd);">
+        <span class="ed-tag et-paid" style="background:var(--forest-bg);color:var(--forest);border:1px solid var(--forest-bd);">무료 — 테스트 기간</span>
+        <h3>전체 프로그램</h3>
+        <div class="ed-price" style="color:var(--forest);">$0 <span>/ 라이선스</span></div>
+        <p class="ed-sub">뷰어, 검증기, 컴파일러를 모두 갖춘 완전한 eCTD 제품군을 제한 없이 이용하세요. 다운로드 링크는 회사 이메일로 신청해 주세요.</p>
+        <ul class="f-list">
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>eCTD 뷰어 — 전체 자료 탐색</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>11개 이상 규제 기관 기준 검증</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>eCTD 컴파일러 — 새 시퀀스 작성</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>문서 수명 주기 전체 추적</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>보고서 내보내기: TXT, CSV, HTML, PDF</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>대용량 자료를 위한 데이터베이스 기반</li>
+          <li><span class="ck ck-y"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>설치 불필요 — 다운로드 후 바로 실행</li>
+          <li><span class="ck ck-n"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><span style="color:var(--faint)">IQ/OQ 적격성 평가 문서</span></li>
+          <li><span class="ck ck-n"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><span style="color:var(--faint)">사용자별 접근 제어 및 감사 추적</span></li>
+        </ul>
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="btn-primary" style="width:100%;justify-content:center;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          무료 다운로드 신청
+        </a>
+      </div>
+
+      <!-- IQ/OQ Validated -->
+      <div class="ed-card ed-lite" style="border-color:var(--amber-bd);">
+        <span class="ed-tag" style="background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-bd);">GMP / 밸리데이션 환경</span>
+        <h3>IQ/OQ 패키지</h3>
+        <div class="ed-price" style="color:var(--amber);">문의 <span>가격은 별도 안내</span></div>
+        <p class="ed-sub">GxP 요건에 따라 운영되며, 규제 환경에서 공식적으로 적격성이 확인된 소프트웨어가 필요한 제약회사를 위한 패키지입니다.</p>
+        <ul class="f-list">
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>무료 전체 프로그램의 모든 기능</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>설치 적격성 평가(IQ) 문서</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>운전 적격성 평가(OQ) 프로토콜 및 보고서</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>사용자별 접근 제어 및 역할 관리</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>GxP/21 CFR Part 11 준수를 위한 감사 추적</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>개발팀의 전담 지원</li>
+          <li><span class="ck ck-y" style="background:var(--amber-bg);"><svg viewBox="0 0 24 24" style="stroke:var(--amber)"><polyline points="20 6 9 17 4 12"/></svg></span>일회성 구매 — 평생 업데이트</li>
+        </ul>
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD IQ/OQ Package Enquiry" class="btn-ghost" style="width:100%;justify-content:center;border-color:var(--amber-bd);color:var(--amber);">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          문의하기
+        </a>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:1.75rem;font-size:14px;color:var(--faint);max-width:620px;margin-left:auto;margin-right:auto;" class="reveal">
+      다운로드 링크를 받으시려면 회사 이메일로 <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" style="color:var(--forest);text-decoration:none;">연락 주세요</a>. 링크와 시작 안내를 신속히 보내 드립니다.
+    </p>
+  </div>
+</section>
+
+<hr>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap reveal">
+    <div class="contact-card">
+      <div class="chip label" style="margin:0 auto 1.4rem;"><div class="chip-dot"></div>문의하기</div>
+      <h2>무료 다운로드를 신청하세요.</h2>
+      <p>회사 이메일로 연락 주시면 다운로드 링크와 시작 안내를 함께 보내 드립니다. 의견, 기술 문의, IQ/OQ 적격성 평가 패키지에 관한 문의도 환영합니다.</p>
+      <div class="contact-pills">
+        <a href="mailto:sg@sgslab.com?subject=Atomic.eCTD Download Request" class="cpill" style="background:var(--forest-bg);border-color:var(--forest-bd);color:var(--forest);font-weight:500;">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          다운로드 신청 — sg@sgslab.com
+        </a>
+      </div>
+      <div style="background:var(--cream-2);border:1px solid var(--border);border-radius:var(--r-sm);padding:12px 20px;margin-bottom:1.75rem;font-size:13px;color:var(--muted);display:inline-flex;align-items:flex-start;gap:10px;text-align:left;max-width:460px;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <strong style="color:var(--ink);font-weight:500;">회사 또는 기관 이메일 주소</strong>로 연락해 주세요. 개인 이메일 계정(Gmail, Hotmail, Yahoo 등)으로는 다운로드 링크를 보내 드리지 않습니다.
+      </div>
+      <br>
+      <div class="contact-pills">
+        <a href="mailto:sg@sgslab.com" class="cpill">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          sg@sgslab.com
+        </a>
+        <div class="cpill">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          불가리아 소피아
+        </div>
+      </div>
+      <p class="addr">SG Pharmaceuticals Limited<br>Cherni Vrah 43A · 1407 Sofia, Bulgaria</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-brand">Atomic.<em>eCTD</em></div>
+  <div class="f-copy">© 2026 Atomic.eCTD. 모든 권리 보유.</div>
+  <div class="f-co">SG Pharmaceuticals Limited<br>불가리아 소피아</div>
+</footer>
+
+<script>window.T={atomTitle:'원자적 트랜잭션 모델',viewer:'뷰어',readOnly:'읽기 전용',validator:'검증기',atomicCheck:'원자적 검사',compiler:'컴파일러',atomicWrite:'원자적 쓰기',reports:'보고서',consistentRead:'일관된 읽기',guarantee:'보장',guaranteeText:'전부 아니면 전무. 중간 상태는 없습니다.'};</script>
+<script src="/assets/site.js"></script>
+</body>
+</html>
